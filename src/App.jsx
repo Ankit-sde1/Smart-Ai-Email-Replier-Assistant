@@ -20,7 +20,7 @@ function App() {
     setError('');
 
     try {
-      const response = await axios.post('email/api/generate', {
+      const response = await axios.post(`${import.meta.env.VITE_API_URL}/email/api/generate`, {
         emailContent,
         tone,
       });
