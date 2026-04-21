@@ -139,8 +139,8 @@ export LLM_API_KEY=your_key_here
 
 **Ankit Raj**
 
-* 🔗 LinkedIn: https://linkedin.com/in/yourprofile
-* 💻 GitHub: https://github.com/yourusername
+* 🔗 LinkedIn:  https://www.linkedin.com/in/ankit-raj-688b56290/
+* 💻 GitHub:  https://github.com/Ankit-sde1
 
 ---
 
